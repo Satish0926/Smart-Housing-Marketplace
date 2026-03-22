@@ -1,0 +1,7 @@
+HTTP/1.1 500 Internal Server Error
+date: Sun, 01 Mar 2026 12:54:10 GMT
+server: uvicorn
+content-length: 205
+content-type: application/json
+x-request-id: 2942dc1a-d6f5-4584-a3de-56e0115770bb
+
